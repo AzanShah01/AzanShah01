@@ -22,6 +22,16 @@ A full-stack-style student mental-health screening web app built around a 17-que
 Python · scikit-learn · React.js · REST API
 → [AzanShah01/neurotrack-ai](https://github.com/AzanShah01/neurotrack-ai)
 
+### CNN Image Classification — CIFAR-10
+Convolutional neural network with data augmentation, dropout and batch normalisation. Measured 5-epoch baseline: 49.52% test accuracy, with training curves, confusion matrix, tests and CI.
+TensorFlow · Keras · CNN
+→ [AzanShah01/cnn-image-classification](https://github.com/AzanShah01/cnn-image-classification)
+
+### Student Performance Predictive Modeling
+Supervised learning models predicting student performance with preprocessing, feature engineering, cross-validation and hyperparameter tuning. Best model: Logistic Regression, 85.4% CV accuracy.
+Python · scikit-learn · Pandas
+→ [AzanShah01/student-performance-predictive-modeling](https://github.com/AzanShah01/student-performance-predictive-modeling)
+
 ## Skills
 
 Python · Machine Learning · Deep Learning · TensorFlow · Keras · scikit-learn · Retrieval-Augmented Generation (RAG) · Large Language Models · Natural Language Processing · Computer Vision · FAISS · Streamlit · React.js · REST APIs · Pandas · NumPy · Git · GitHub · Jupyter Notebook · Google Colab
